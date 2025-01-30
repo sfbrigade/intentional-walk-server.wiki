@@ -1,15 +1,17 @@
-# Intentional Walk Server Wiki
-
 This wiki will hopefully help you with "questions" that you might have about this project and how to contribute.
 
-## APIS
+# APIS
 
-[[api]] - Documents the client API
+Documents the client [[api]]
 
-## Contributing Code
+# Contributing Code
 
-Here are some best practices for contributing code to the project. [[contributing]]
+Here are some best practices and step-by-step guides on [[contributing]] code to the project.
 
-## Docker
+# Docker
 
 We use [[docker]] to help with local coding and development.
+
+# Heroku
+
+The server is hosted on [[heroku]].
