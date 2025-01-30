@@ -1,13 +1,15 @@
-Intentional Walk API
-====================
+# Intentional Walk Server Wiki
 
-## Client API
+This wiki will hopefully help you with "questions" that you might have about this project and how to contribute.
 
-| Method | Endpoint | Required Fields | Optional Fields | Description |
-| ------ | -------- | --------------- | --------------- | ----------- |
-| POST | `/api/appuser/create` | `account_id`, `name`, `email`, `zip`, `age` | | Create app user profile with device ID as `account_id`|
-| PUT  | `/api/appuser/create` | `account_id` | `name`, `zip`, `age`, `is_latino`, `gender`, `gender_other`, `race`, `race_other` | Update app user profile with demographic data |
-| POST | `/api/dailywalk/create` | `account_id`, `daily_walks` | | Write daily walk data for a device |
-| POST | `/api/dailywalk/get` | `account_id` | | List daily walk data for a device |
-| GET  | `/api/contest/current` | | | Get the current or most recent contest
-```
+## APIS
+
+[[api]] - Documents the client API
+
+## Contributing Code
+
+Here are some best practices for contributing code to the project. [[contributing]]
+
+## Docker
+
+We use [[docker]] to help with local coding and development.
