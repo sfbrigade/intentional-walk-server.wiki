@@ -54,6 +54,27 @@ Go ahead and commit as often as you'd like inside of the branch that you are wor
 
 > ```git merge --squash``` is a Git operation that allows you to take all the changes from one branch and squash them into a single commit on top of the branch you're currently on. This is different from a regular merge, where all commits from the feature branch are preserved. By squashing them into one, you're essentially saying, "Take all these changes as if they happened in a single moment." [source](https://graphite.dev/guides/git-merge-squash#what-is-git-merge-squash)
 
+### Test before pushing back to repo
+
+Please make sure that your latest changes don't break anything and that they pass the test suite.
+
+```bash
+docker-compose stop
+docker-compose build
+
+# assuming it builds with no errors, fire it up again
+docker-compose up
+
+# In another terminal, get into the server's bash shell
+docker-compose exec server bash -l
+
+# run the pytest suite
+pytest
+```
+
+If you get warnings, see if you can clean them up.
+If you have errors, do NOT go any further.  Either fix your code, or update the test suite.
+
 ### Pushing code back to repo
 
 Confirm that you have the main github repo (and not your fork) as your origin remote: ```git remote -v```
