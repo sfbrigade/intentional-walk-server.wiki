@@ -15,3 +15,7 @@ We use [[docker]] to help with local coding and development.
 # Heroku
 
 The server is hosted on [[heroku]].
+
+# Poetry
+
+We use [[poetry]] as a tool for dependency management and packaging in Python.
