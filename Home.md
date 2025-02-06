@@ -2,7 +2,7 @@ This wiki will hopefully help you with "questions" that you might have about thi
 
 # API Reference
 
-Documents the client [[api-reference]]
+Documents the client [[APIs|api-reference]].
 
 # Contributing Code
 
