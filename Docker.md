@@ -2,7 +2,7 @@
 
 ## Upgrading major version of DB containers
 
-On an infrequent basis, the version of Postgres that we use for the server will need to be upgraded.  It's as simple as upgrading the image in docker-compose.yml from "image: postgres:14" to "image: postgres:15" (as an example).  However, if you attempt to just run ```docker-compose up``` after bumping the version, you will encounter an error like this:
+On an infrequent basis, the version of Postgres that we use for the server will need to be upgraded.  It's as simple as upgrading the image in docker-compose.yml from "image: postgres:14" to "image: postgres:15" (as an example).  However, if you attempt to just run ```docker compose up``` after bumping the version, you will encounter an error like this:
 
 ```text
 Attaching to coverage-1, db-1, server
@@ -38,11 +38,11 @@ local     mvp_postgres-data
 The name that you want will/should contain **intentional-walk** in the name.  In the above example the name is:
 **intentional-walk-server_postgres-data**
 
-You'll need to remove that volume and then try docker-compose again.
+You'll need to remove that volume and then try docker compose again.
 
 ```bash
 # make sure services are down
-docker-compose down
+dockercompose down
 
 # ok, now remove the volume
 docker volume rm intentional-walk-server_postgres-data
@@ -54,7 +54,7 @@ docker volume ls -f name=postgres
 Now you can up the docker containers again
 
 ```bash
-docker-compose up
+docker compose up
 ```
 
 ```text
@@ -86,7 +86,7 @@ NOTE: Your previous admin user will no longer exist at this point.
 Here's how to recreate your admin login
 
 ```bash
-docker-compose exec server bash -l
+docker compose exec server bash -l
 
 # you'll now be at a bash prompt
 python manage.py createsuperuser
