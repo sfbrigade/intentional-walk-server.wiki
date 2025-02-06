@@ -31,6 +31,9 @@ git log --stat ..FETCH_HEAD
 
 # To merge in the code, execute this command:
 git merge FETCH_HEAD
+
+# Alternatively, to fetch AND merge all the latest changes in one step, if your master branch is already tracking origin/master:
+git pull
 ```
 
 ### Create a branch to work on
@@ -59,14 +62,14 @@ Go ahead and commit as often as you'd like inside of the branch that you are wor
 Please make sure that your latest changes don't break anything and that they pass the test suite.
 
 ```bash
-docker-compose stop
-docker-compose build
+docker compose stop
+docker compose build
 
 # assuming it builds with no errors, fire it up again
-docker-compose up
+docker compose up
 
 # In another terminal, get into the server's bash shell
-docker-compose exec server bash -l
+docker compose exec server bash -l
 
 # run the pytest suite
 pytest
@@ -109,6 +112,12 @@ remote:
 To https://github.com/sfbrigade/intentional-walk-server.git
  * [new branch]      220-upgrade-postgres-in-docker -> 220-upgrade-postgres-in-docker
 Branch '220-upgrade-postgres-in-docker' set up to track remote branch '220-upgrade-postgres-in-docker' from 'origin'.
+```
+
+After this first push, your branch is set up to automatically track the corresponding remote. So any subsequent commits can be pushed with just:
+
+```
+$ git push
 ```
 
 ### Pull Request
