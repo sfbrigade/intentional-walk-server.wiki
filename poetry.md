@@ -8,10 +8,10 @@ This file controls which packages (and versions of said packages) we use for thi
 
 ```bash
 # Make sure docker and the "server" are running
-docker-compose up
+docker compose up
 
 # In another terminal, run this command to update the poetry.lock file
-docker-compose exec server poetry lock
+docker compose exec server poetry lock
 ```
 
 # Testing after a major upgrade
@@ -19,14 +19,14 @@ docker-compose exec server poetry lock
 If you upgrade something, you'll want to test it.  But, before you test it, you'll need to rebuild the code.
 
 ```bash
-docker-compose stop
-docker-compose build
+docker compose stop
+docker compose build
 
 # assuming it builds with no errors, fire it up again
-docker-compose up
+docker compose up
 
 # In another terminal, get into the server's bash shell
-docker-compose exec server bash -l
+docker compose exec server bash -l
 
 # run the pytest suite
 pytest
