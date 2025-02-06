@@ -34,7 +34,7 @@ Francis has the keys for these deployments and can add developers with push priv
 
    If you need access to staging or prod, substitute `test` with `staging` or `prod` as needed.
 
-5. To trigger a deploy, push from your repository to the corresponding Heroku repository:
+5. To trigger a deploy, push from your repository to the corresponding Heroku repository. Make sure your master branch is up to date with the latest from origin first.:
 
    ```
    $ git push test master
