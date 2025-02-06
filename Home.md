@@ -1,8 +1,8 @@
 This wiki will hopefully help you with "questions" that you might have about this project and how to contribute.
 
-# APIS
+# API Reference
 
-Documents the client [[api]]
+Documents the client [[apis]]
 
 # Contributing Code
 
