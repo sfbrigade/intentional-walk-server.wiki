@@ -78,6 +78,18 @@ pytest
 If you get warnings, see if you can clean them up.
 If you have errors, do NOT go any further.  Either fix your code, or update the test suite.
 
+If you are getting errors related to the React SPA web app built by Vite, it may be related to missing client packages that have been added by others since the last build. To check:
+
+```
+# In another terminal, get into the server's bash shell
+docker compose exec server bash -l
+
+# Install client packages
+npm install
+```
+
+Then quit and re-start the server.
+
 ### Pushing code back to repo
 
 Confirm that you have the main github repo (and not your fork) as your origin remote: ```git remote -v```
